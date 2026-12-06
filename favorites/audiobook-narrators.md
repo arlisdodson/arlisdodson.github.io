@@ -48,6 +48,13 @@
 * Martha Wells
     * [The Murderbot Diaries](https://en.wikipedia.org/wiki/The_Murderbot_Diaries)
         * All Systems Read (Book 1)
+            * Entertaining
+        * Artificial Condition (Book 2)
+            * More entertaining than Book 1
+        * Rogue Protocol Read (Book 3)
+            * More entertaining than Book 2
+        * Exit Strategy
+            * Borrowed but not listened to ...
 
 ## Robert Hardy
 * John Mortimer
