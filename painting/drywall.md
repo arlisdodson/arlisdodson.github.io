@@ -49,7 +49,7 @@
         * joint compound for large holes
         * Materials
             * DAP Spackling Paste, White, 8 Oz (7079810200)
-            * DAP Wallboard Joint Compoound, White, 3 Lb (7079810100)
+            * DAP Wallboard Joint Compound, White, 3 Lb (7079810100)
         * Tools
             * 2" Amazon Basics Flex Professional Grade Putty Knife Scraper with Carbon Steel Blade
             * 6" Warner 90137 ProGrip Full Flex Board Knife
