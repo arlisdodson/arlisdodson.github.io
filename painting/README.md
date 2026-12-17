@@ -1,4 +1,4 @@
-# Painint
+# Painting
 
 
 * [Drywall](./drywall.md)

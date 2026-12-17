@@ -2,5 +2,5 @@
 
 * [Favorites](favorites/README.md)
 * [Literature I Have Read and Enjoyed](reading/README.md)
-* [Paintin](painint/README.md)
+* [Painting](painting/README.md)
 * [Writing](writing/README.md)

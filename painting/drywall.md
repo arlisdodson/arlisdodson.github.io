@@ -40,7 +40,7 @@
         * (if required) third application of mud atop the mesh tape
             * LESS MUD IS BETTER
             * sand (180 or 220)
-        * prime atop mesh tape
+        * primer atop mesh tape
         * paint coat 1
         * paint coat 2
 * [How to Patch a Drywall Hole (2021)](https://www.youtube.com/watch?v=PLGmTzEGSIY)
