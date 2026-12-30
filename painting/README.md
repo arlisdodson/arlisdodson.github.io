@@ -1,5 +1,5 @@
 # Painting
 
 
-* [Drywall](./drywall.md)
+* [Drywall](../drywall/README.md)
 
