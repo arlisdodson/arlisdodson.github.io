@@ -2,6 +2,8 @@
 
 # YouTube Videos of Interest
 
+* [That Kilted Guy DIY](./ThatKiltedGuyDIY.md)
+    * I appreciate his teaching style
 * [This Old House](#this-old-house)
 
 
